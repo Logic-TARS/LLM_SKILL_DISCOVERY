@@ -1,0 +1,5 @@
+scripts/llm_loop.py
+scripts/train_with_llm.py
+models/
+outputs/
+*.vsix
